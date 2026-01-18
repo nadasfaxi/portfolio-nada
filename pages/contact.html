@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mon Site</title>
+      <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Contactez-moi</h1>
+        <nav>
+             <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Formulaire de contact</h2>
+            
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nom complet :</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Adresse email :</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Sujet :</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Choisir un sujet</option>
+                        <option value="question">Question</option>
+                        <option value="projet">Projet</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                
+                <button type="submit">Envoyer le message</button>
+            </form>
+            
+            <div style="margin-top: 40px;">
+                <h3>Mes coordonnées</h3>
+                <p><strong>Email :</strong> nadasfaxi@iit.ens.tn</p>
+                <p><strong>Téléphone :</strong> +216 55 423 578</p>
+                <p><strong>Adresse :</strong> Institut International de Technologie, Sfax</p>
+            </div>
+        </section>
+    </main>
+
+     <footer>
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+            <div>
+                <p>© 2025 Mon Portfolio - Projet Programmation Web 1</p>
+                <p><i class="bi bi-envelope"></i> Contact : nadasfaxi@iit.ens.tn</p>
+            </div>
+            <div>
+                <p><i class="bi bi-info-circle"></i> Site développé avec HTML5, CSS3 & JavaScript</p>
+                <p><i class="bi bi-person-check"></i> Étudiante : Nada Sfaxi - GI1</p>
+            </div>
+        </div>
+    </footer>
+
+  <script src="../scripts/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Mon Site</title>
+      <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Quiz Informatique</h1>
+        <nav>
+  <ul>
+                <li><a href="../index.html" >Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html" class="active">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Testez vos connaissances en informatique</h2>
+            <p>Ce quiz contient 5 questions sur les concepts de base.</p>
+            
+            <form id="quiz-form">
+               
+                <div class="question">
+                    <h3>Question 1 : Quelle balise HTML est utilisée pour les paragraphes ?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="q1" value="a"> &lt;div&gt;
+                        </label>
+                        <label>
+                            <input type="radio" name="q1" value="b"> &lt;p&gt;
+                        </label>
+                        <label>
+                            <input type="radio" name="q1" value="c"> &lt;span&gt;
+                        </label>
+                    </div>
+                </div>
+                
+            
+                <div class="question">
+                    <h3>Question 2 : Quelle propriété CSS change la couleur du texte ?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="q2" value="a"> color
+                        </label>
+                        <label>
+                            <input type="radio" name="q2" value="b"> background-color
+                        </label>
+                        <label>
+                            <input type="radio" name="q2" value="c"> font-color
+                        </label>
+                    </div>
+                </div>
+                
+               
+                <div class="question">
+                    <h3>Question 3 : Comment déclarer une variable en JavaScript ?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="q3" value="a"> variable x;
+                        </label>
+                        <label>
+                            <input type="radio" name="q3" value="b"> let x;
+                        </label>
+                        <label>
+                            <input type="radio" name="q3" value="c"> Les deux réponses
+                        </label>
+                    </div>
+                </div>
+                
+               
+                <div class="question">
+                    <h3>Question 4 : Quel attribut HTML rend un champ obligatoire ?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="q4" value="a"> required="true"
+                        </label>
+                        <label>
+                            <input type="radio" name="q4" value="b"> required
+                        </label>
+                        <label>
+                            <input type="radio" name="q4" value="c"> mandatory
+                        </label>
+                    </div>
+                </div>
+                
+               
+                <div class="question">
+                    <h3>Question 5 : Quelle méthode JavaScript affiche une boîte de dialogue ?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="q5" value="a"> alert()
+                        </label>
+                        <label>
+                            <input type="radio" name="q5" value="b"> console.log()
+                        </label>
+                        <label>
+                            <input type="radio" name="q5" value="c"> document.write()
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 6 : Quel langage est utilisé pour structurer une page web ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q6" value="a"> CSS</label>
+                        <label><input type="radio" name="q6" value="b"> HTML</label>
+                        <label><input type="radio" name="q6" value="c"> JavaScript</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 7 : Quel sélecteur CSS cible un élément par son id ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q7" value="a"> .element</label>
+                        <label><input type="radio" name="q7" value="b"> #element</label>
+                        <label><input type="radio" name="q7" value="c"> element</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 8 : Quel mot-clé JavaScript permet de définir une constante ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q8" value="a"> let</label>
+                        <label><input type="radio" name="q8" value="b"> var</label>
+                        <label><input type="radio" name="q8" value="c"> const</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 9 : Quel attribut HTML permet d’ouvrir un lien dans un nouvel onglet ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q9" value="a"> new</label>
+                        <label><input type="radio" name="q9" value="b"> target="_blank"</label>
+                        <label><input type="radio" name="q9" value="c"> href="_new"</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 10 : Quelle balise HTML est utilisée pour créer un formulaire ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q10" value="a"> &lt;input&gt;</label>
+                        <label><input type="radio" name="q10" value="b"> &lt;form&gt;</label>
+                        <label><input type="radio" name="q10" value="c"> &lt;fieldset&gt;</label>
+                    </div>
+                </div>
+
+
+
+
+                
+                <button type="submit">Voir mon score</button>
+            </form>
+            
+            <div id="quiz-result" style="display: none; margin-top: 32px; padding: 16px; background: #e8f4fc; border-radius: 5px;"></div>
+        </section>
+    </main>
+
+     <footer>
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+            <div>
+                <p>© 2025 Mon Portfolio - Projet Programmation Web 1</p>
+                <p><i class="bi bi-envelope"></i> Contact : nadasfaxi@iit.ens.tn</p>
+            </div>
+            <div>
+                <p><i class="bi bi-info-circle"></i> Site développé avec HTML5, CSS3 & JavaScript</p>
+                <p><i class="bi bi-person-check"></i> Étudiante : Nada Sfaxi - GI1</p>
+            </div>
+        </div>
+    </footer>
+  <script src="../scripts/script.js"></script>
+</body>
+</html>

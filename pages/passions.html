@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passions - Mon Site</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        .sport-card {
+            border: 2px solid #3498db;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 25px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .sport-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .passion-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .passion-list li {
+            background: #ecf0f1;
+            margin: 8px 0;
+            padding: 12px 15px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+            display: flex;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+        
+        .passion-list li:hover {
+            background: #dfe6e9;
+        }
+        
+        .passion-list i {
+            margin-right: 10px;
+            font-size: 20px;
+        }
+        
+        .qualities-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 15px;
+        }
+        
+        .quality-tag {
+            background: #3498db;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 25px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .level-badge {
+            display: inline-block;
+            background: #cc532e92;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 15px;
+            margin-left: 10px;
+        }
+        
+        .achievement {
+            background: #f8f9fa;
+            border-left: 4px solid #e74c3c;
+            padding: 10px 15px;
+            margin: 10px 0;
+            border-radius: 0 8px 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mes passions</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html" class="active">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2><i class="bi bi-trophy"></i> Sports pratiqués</h2>
+            
+            <div class="sport-card">
+                <h3><i class="bi bi-person-bounding-box" style="color: #8b4513;"></i> Karaté</h3>
+                <p><strong>Niveau :</strong> Avancé <span class="level-badge">Ceinture marron</span></p>
+                <p><strong>Expérience :</strong> Plusieurs années de pratique</p>
+                <p><strong>Compétences développées :</strong> Discipline, concentration, maîtrise de soi</p>
+                <div class="achievement">
+                    <strong><i class="bi bi-award"></i> Réalisation :</strong> Atteint le niveau de ceinture marron
+                </div>
+            </div>
+            
+            <div class="sport-card">
+                <h3><i class="bi bi-joystick" style="color: #27ae60;"></i> Football</h3>
+                <p><strong>Niveau :</strong> Intermédiaire</p>
+                <p><strong>Fréquence :</strong> Loisir régulier</p>
+                <p><strong>Poste préféré :</strong> Milieu de terrain / Attaquant</p>
+                <p><strong>Compétences développées :</strong> Travail d'équipe, stratégie, endurance</p>
+            </div>
+            
+            <div class="sport-card">
+                <h3><i class="bi bi-arrow-through-heart" style="color: #8e44ad;"></i> Équitation</h3>
+                <p><strong>Niveau :</strong> Intermédiaire</p>
+                <p><strong>Type :</strong> Loisir occasionnel</p>
+                <p><strong>Expérience :</strong> Randonnées équestres et cours d'équitation</p>
+                <p><strong>Compétences développées :</strong> Équilibre, connexion avec l'animal, patience</p>
+            </div>
+        </section>
+        
+        <section>
+            <h2><i class="bi bi-heart"></i> Autres centres d'intérêt</h2>
+            <ul class="passion-list">
+                <li><i class="bi bi-code-slash" style="color: #007acc;"></i> Programmation et développement de projets personnels</li>
+                <li><i class="bi bi-bar-chart" style="color: #f2c811;"></i> Analyse de données et Business Intelligence</li>
+                <li><i class="bi bi-book" style="color: #3498db;"></i> Lecture technique et scientifique</li>
+                <li><i class="bi bi-globe" style="color: #2ecc71;"></i> Découverte de nouvelles technologies</li>
+                <li><i class="bi bi-people" style="color: #9b59b6;"></i> Sports collectifs et activités sociales</li>
+                <li><i class="bi bi-music-note-beamed" style="color: #e74c3c;"></i> Musique et concerts</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2><i class="bi bi-stars"></i> Mes qualités développées</h2>
+            <div class="qualities-container">
+                <span class="quality-tag"><i class="bi bi-shield-check"></i> Discipline</span>
+                <span class="quality-tag"><i class="bi bi-people"></i> Travail d'équipe</span>
+                <span class="quality-tag"><i class="bi bi-lightbulb"></i> Concentration</span>
+                <span class="quality-tag"><i class="bi bi-graph-up"></i> Persévérance</span>
+                <span class="quality-tag"><i class="bi bi-clock"></i> Patience</span>
+                <span class="quality-tag"><i class="bi bi-arrow-repeat"></i> Adaptabilité</span>
+                <span class="quality-tag"><i class="bi bi-bullseye"></i> Détermination</span>
+                <span class="quality-tag"><i class="bi bi-person-arms-up"></i> Maîtrise de soi</span>
+                <span class="quality-tag"><i class="bi bi-tools"></i> Résolution de problèmes</span>
+                <span class="quality-tag"><i class="bi bi-calendar-check"></i> Rigueur</span>
+            </div>
+        </section>
+        
+        <section>
+            <h2><i class="bi bi-eye"></i> Ce que le sport m'a appris</h2>
+            <div style="background: #f8f9fa; padding: 24px; border-radius: 10px; margin-top: 16px;">
+                <p>La pratique régulière du sport, en particulier des arts martiaux comme le karaté, m'a enseigné des valeurs essentielles qui se reflètent dans mon parcours académique et professionnel :</p>
+                <ul style="margin-left: 32px;">
+                    <li><strong>La discipline</strong> nécessaire pour atteindre la ceinture marron en karaté se traduit par une rigueur dans mes études et projets.</li>
+                    <li><strong>Le travail d'équipe</strong> développé au football m'aide dans les projets collaboratifs en informatique.</li>
+                    <li><strong>La persévérance</strong> face aux défis, aussi bien sur le tatami que dans la résolution de problèmes techniques.</li>
+                    <li><strong>L'équilibre</strong> entre vie étudiante et passions, essentiel pour maintenir une productivité optimale.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+     <footer>
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+            <div>
+                <p>© 2025 Mon Portfolio - Projet Programmation Web 1</p>
+                <p><i class="bi bi-envelope"></i> Contact : nadasfaxi@iit.ens.tn</p>
+            </div>
+            <div>
+                <p><i class="bi bi-info-circle"></i> Site développé avec HTML5, CSS3 & JavaScript</p>
+                <p><i class="bi bi-person-check"></i> Étudiante : Nada Sfaxi - GI1</p>
+            </div>
+        </div>
+    </footer>
+
+  <script src="../scripts/script.js"></script>
+</body>
+</html>
